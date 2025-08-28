@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local AI Quick Actions</title>
+    <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <header>
+            <h1>Local AI Actions</h1>
+        </header>
+
+        <main>
+            <section id="selectionInfo" class="section">
+                <h3>Current Selection</h3>
+                <div id="selectionText" class="selection-text">
+                    No text selected
+                </div>
+            </section>
+
+            <section id="actionsSection" class="section">
+                <h3>Available Actions</h3>
+                <div id="actionsList" class="actions-list">
+                    <!-- Actions will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <section id="statusSection" class="section">
+                <div id="apiStatus" class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Checking API...</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <button id="openOptions" class="btn btn-secondary">Settings</button>
+            <button id="refreshActions" class="btn btn-primary">Refresh</button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
